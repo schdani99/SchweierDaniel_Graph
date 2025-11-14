@@ -1,0 +1,28 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GraphEditor", "GraphEditor.csproj", "{E6F8E5FB-EB51-451C-8595-B897F49993AB}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "GrapeditorSetup", "..\GrapeditorSetup\GrapeditorSetup.vdproj", "{CFCE247B-C4A2-4E0D-AF23-D173CF29255B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E6F8E5FB-EB51-451C-8595-B897F49993AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6F8E5FB-EB51-451C-8595-B897F49993AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6F8E5FB-EB51-451C-8595-B897F49993AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6F8E5FB-EB51-451C-8595-B897F49993AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CFCE247B-C4A2-4E0D-AF23-D173CF29255B}.Debug|Any CPU.ActiveCfg = Debug
+		{CFCE247B-C4A2-4E0D-AF23-D173CF29255B}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A415E930-19C3-4354-9CC6-CD187362DF17}
+	EndGlobalSection
+EndGlobal
