@@ -10,7 +10,7 @@ using System.Text.Json;
 
 
 
-namespace GraphEditor
+namespace GraphEditor 
 {
     public partial class GUI : Form
     {
@@ -65,15 +65,6 @@ namespace GraphEditor
         private string autoSaveDir = Path.Combine(
     Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
     "GraphEditor");
-
-
-
-
-
-
-
-
-
 
 
         public GUI() //GUI
