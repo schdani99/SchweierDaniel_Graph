@@ -1422,7 +1422,7 @@ namespace GraphEditor
                 UpdateEdgeIndices();
                 BuildAdjacencyMatrix();
 
-                bool vanNegativEl = edges.Any(edge => edge.Weight <= 0);
+                bool vanNegativEl = edges.Any(edge => edge.Weight < 0);
                 if (vanNegativEl)
                 {
                     AddTextToConsole("Hiba: A gráf negatív súlyú éleket tartalmaz,vagy nincs súlya az éleknek, Dijkstra algoritmus nem futtatható!");
